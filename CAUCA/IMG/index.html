@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cauca</title>
+  <!-- Ruta corregida -->
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <header>
+    <h1>Departamento del Cauca</h1>
+  </header>
+
+  <main>
+    <!-- Carrusel -->
+    <div class="carousel">
+      <div class="slides">
+        <img src="/CAUCA/IMG/CAUCA.jpg" alt="Cauca 1">
+        <img src="/CAUCA/IMG/popayan.jpg" alt="Cauca 2">
+        <img src="/CAUCA/IMG/silvia.jpg" alt="Cauca 3">
+      </div>
+      <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+      <button class="next" onclick="moveSlide(1)">&#10095;</button>
+    </div>
+
+    <p class="descripcion">
+      Cauca es uno de los treinta y dos departamentos que, junto a Bogotá, Distrito Capital,
+      conforman la República de Colombia.  
+      Su capital es Popayán. Está ubicado al suroccidente del país en las regiones Andina
+      y Pacífica, limitando al norte con Valle del Cauca y Tolima, al oriente con Huila,
+      al suroriente con Caquetá, al sur con Putumayo y Nariño, y al noroccidente con el océano Pacífico.
+    </p>
+    <a href="../../index.html" class="btn">⬅ Volver al inicio</a>
+  </main>
+
+  <footer>
+    <p>© 2025 Sur Occidente Colombiano</p>
+  </footer>
+
+  <script>
+    let slideIndex = 0;
+    const slides = document.querySelectorAll(".slides img");
+
+    function showSlide(index) {
+      slides.forEach((img, i) => {
+        img.style.display = (i === index) ? "block" : "none";
+      });
+    }
+
+    function moveSlide(n) {
+      slideIndex = (slideIndex + n + slides.length) % slides.length;
+      showSlide(slideIndex);
+    }
+
+    // Mostrar la primera imagen
+    showSlide(slideIndex);
+  </script>
+</body>
+</html>
