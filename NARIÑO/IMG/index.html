@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nariño</title>
+  <!-- 👇 ruta corregida -->
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <header>
+    <h1>Departamento de Nariño</h1>
+  </header>
+
+  <main>
+    <!-- Carrusel -->
+    <div class="carousel">
+      <div class="slides">
+        <img src="/NARIÑO/IMG/NARIÑO.jpg" alt="Nariño 1">
+        <img src="/NARIÑO/IMG/laguna.jpg" alt="Nariño 2">
+        <img src="/NARIÑO/IMG/playa.jpg" alt="Nariño 3">
+      </div>
+      <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+      <button class="next" onclick="moveSlide(1)">&#10095;</button>
+    </div>
+
+   <p class="descripcion">
+      Nariño es uno de los treinta y dos departamentos que, junto con Bogotá, Distrito Capital, 
+forman la República de Colombia. 
+Su capital es San Juan de Pasto. Está ubicado en el extremo suroeste del país, 
+en las regiones andina y pacífica,
+ limitando al norte con Cauca, al este con Putumayo, al sur con la República
+ de Ecuador y al oeste con el océano Pacífico.
+
+Nariño presenta una geografía diversa y clima variado según las altitudes: caluroso 
+en la planicie del Pacífico y frío en la parte montañosa
+, donde vive la mayor parte de la población, situación que se repite en sentido norte-sur. 
+El departamento es esencialmente agrícola y ganadero
+    </p>
+    <a href="../../index.html" class="btn">⬅ Volver al inicio</a>
+  </main>
+
+  <footer>
+    <p>© 2025 Sur Occidente Colombiano</p>
+  </footer>
+
+  <script>
+    let slideIndex = 0;
+    const slides = document.querySelectorAll(".slides img");
+
+    function showSlide(index) {
+      slides.forEach((img, i) => {
+        img.style.display = (i === index) ? "block" : "none";
+      });
+    }
+
+    function moveSlide(n) {
+      slideIndex = (slideIndex + n + slides.length) % slides.length;
+      showSlide(slideIndex);
+    }
+
+    // Mostrar la primera imagen
+    showSlide(slideIndex);
+  </script>
+</body>
+</html>

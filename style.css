@@ -82,3 +82,44 @@ footer {
   padding: 1rem;
   margin-top: 2rem;
 }
+.carousel {
+  position: relative;
+  max-width: 800px;
+  margin: 1.5rem auto;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.slides img {
+  width: 100%;
+  display: none;
+  border-radius: 12px;
+}
+
+/* Botones */
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+.prev:hover, .next:hover {
+  background: rgba(0,0,0,0.8);
+}
+.descripcion {
+  font-size: 1.3rem;   /* aumenta el tamaño (1rem ≈ 16px) */
+  line-height: 1.6;    /* más espacio entre líneas */
+  text-align: justify; /* texto alineado bonito */
+  max-width: 800px;    /* ancho controlado */
+  margin: 1rem auto;   /* centrado */
+}
